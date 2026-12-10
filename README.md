@@ -1,8 +1,8 @@
 <div align="center">
 
-# BENTOTA RESORT CONCEPT
+# BENTOTA RESORT
 
-### An independent redesign concept for Taj Bentota Resort & Spa, Sri Lanka
+### An independent redesign for Taj Bentota Resort & Spa, Sri Lanka
 
 A digital experience presented by Zyberlane.
 
@@ -17,19 +17,19 @@ Inspired by Gireesh Kumar Reddy.
 
 ![Bentota Resort Concept hero: an ocean-view room at Taj Bentota](./assets/cover.webp)
 
-> Independent website redesign concept by Zyberlane. Not the official hotel website.
+> Independent website redesign by Zyberlane. Not the official hotel website.
 
 ## Overview
 
-Bentota Resort Concept is an independent, cinematic redesign concept for Taj Bentota Resort & Spa on the south-west coast of Sri Lanka. It combines immersive coastal storytelling, interactive room galleries, responsive accommodation discovery and a non-transactional stay-planning experience. It shows no prices or live availability, and every booking link goes to the official Taj Bentota page.
+Bentota Resort Concept is an independent, cinematic redesign for Taj Bentota Resort & Spa on the south-west coast of Sri Lanka. It combines immersive coastal storytelling, interactive room galleries, responsive accommodation discovery and a non-transactional stay-planning experience. It shows no prices or live availability, and every booking link goes to the official Taj Bentota page.
 
 ## Project Details
 
 | | |
 |---|---|
 | Project | Bentota Resort Concept |
-| Category | Hospitality & Cinematic Website Concepts |
-| Type | Independent concept / authorized adaptation |
+| Category | Hospitality & Cinematic Website Portfolios |
+| Type | Independent recreation / authorized adaptation |
 | Presented by | Zyberlane |
 | Status | Live, maintained |
 | Source Code | Private |
