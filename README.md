@@ -15,19 +15,19 @@ Inspired by Gireesh Kumar Reddy.
 
 ---
 
-![Bentota Resort Concept hero: an ocean-view room at Taj Bentota](./assets/cover.webp)
+![Bentota Resort hero: an ocean-view room at Taj Bentota](./assets/cover.webp)
 
 > Independent website redesign by Zyberlane. Not the official hotel website.
 
 ## Overview
 
-Bentota Resort Concept is an independent, cinematic redesign for Taj Bentota Resort & Spa on the south-west coast of Sri Lanka. It combines immersive coastal storytelling, interactive room galleries, responsive accommodation discovery and a non-transactional stay-planning experience. It shows no prices or live availability, and every booking link goes to the official Taj Bentota page.
+Bentota Resort is an independent, cinematic redesign for Taj Bentota Resort & Spa on the south-west coast of Sri Lanka. It combines immersive coastal storytelling, interactive room galleries, responsive accommodation discovery and a non-transactional stay-planning experience. It shows no prices or live availability, and every booking link goes to the official Taj Bentota page.
 
 ## Project Details
 
 | | |
 |---|---|
-| Project | Bentota Resort Concept |
+| Project | Bentota Resort |
 | Category | Hospitality & Cinematic Website Portfolios |
 | Type | Independent recreation / authorized adaptation |
 | Presented by | Zyberlane |
@@ -50,11 +50,11 @@ Vanilla HTML, CSS and JavaScript with a custom animation engine. No build step. 
 
 ### Desktop
 
-![Bentota Resort Concept desktop preview: room categories](./assets/desktop.webp)
+![Bentota Resort desktop preview: room categories](./assets/desktop.webp)
 
 ### Mobile
 
-![Bentota Resort Concept mobile preview](./assets/mobile.webp)
+![Bentota Resort mobile preview](./assets/mobile.webp)
 
 ## Live Experience
 
@@ -68,7 +68,7 @@ The source code maintained for this implementation is hosted in a private reposi
 
 ## Credits & Attribution
 
-Bentota Resort Concept is an authorized portfolio adaptation by Zyberlane, based on the original **Hidden Stories** implementation by **Gireesh Kumar Reddy**.
+Bentota Resort is an authorized portfolio adaptation by Zyberlane, based on the original **Hidden Stories** implementation by **Gireesh Kumar Reddy**.
 
 - Original repository: <https://github.com/gireeshkumarreddy/hidden>
 - Pinned source commit: `baf9df48bfe40f140c12ad199e90b1efc8076bb5`
